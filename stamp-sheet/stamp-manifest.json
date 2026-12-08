@@ -1,0 +1,353 @@
+{
+  "cellWidth": 1269.5,
+  "fontSize": 1000,
+  "allOk": true,
+  "generatedAt": "2026-12-08T01:19:30.999Z",
+  "font": "test/fonts/noto-emoji.ttf",
+  "fridayReprintIds": [
+    "rainbow-flag",
+    "keycap-1",
+    "couple-heart",
+    "eyes-speech-bubble"
+  ],
+  "stickers": [
+    {
+      "id": "rainbow-flag",
+      "label": "彩虹旗",
+      "text": "🏳️‍🌈",
+      "glyphIndexes": [
+        1847
+      ],
+      "measuredFrame": [
+        70.3,
+        -766.6,
+        1199.2,
+        83
+      ],
+      "expectedFrame": [
+        70.3,
+        -766.6,
+        1199.2,
+        83
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "keycap-1",
+      "label": "数字 1 键帽",
+      "text": "1️⃣",
+      "glyphIndexes": [
+        1527
+      ],
+      "measuredFrame": [
+        136.7,
+        -839.8,
+        1132.8,
+        156.3
+      ],
+      "expectedFrame": [
+        136.7,
+        -839.8,
+        1132.8,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "keycap-hash",
+      "label": "井号键帽",
+      "text": "#️⃣",
+      "glyphIndexes": [
+        1525
+      ],
+      "measuredFrame": [
+        136.7,
+        -839.8,
+        1132.8,
+        156.3
+      ],
+      "expectedFrame": [
+        136.7,
+        -839.8,
+        1132.8,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "couple-heart",
+      "label": "情侣夹红心",
+      "text": "👩‍❤️‍👨",
+      "glyphIndexes": [
+        637
+      ],
+      "measuredFrame": [
+        39.1,
+        -839.8,
+        1230.5,
+        156.3
+      ],
+      "expectedFrame": [
+        39.1,
+        -839.8,
+        1230.5,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "eyes-speech-bubble",
+      "label": "眼睛套对话框",
+      "text": "👁️‍🗨️",
+      "glyphIndexes": [
+        1409
+      ],
+      "measuredFrame": [
+        156.3,
+        -717.8,
+        1113.3,
+        34.2
+      ],
+      "expectedFrame": [
+        156.3,
+        -717.8,
+        1113.3,
+        34.2
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "transgender-flag",
+      "label": "跨性别旗",
+      "text": "🏳️‍⚧️",
+      "glyphIndexes": [
+        1848
+      ],
+      "measuredFrame": [
+        70.3,
+        -766.6,
+        1199.2,
+        83
+      ],
+      "expectedFrame": [
+        70.3,
+        -766.6,
+        1199.2,
+        83
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "family",
+      "label": "家庭",
+      "text": "👨‍👩‍👧",
+      "glyphIndexes": [
+        1462
+      ],
+      "measuredFrame": [
+        143.1,
+        -668.9,
+        1126.5,
+        -14.6
+      ],
+      "expectedFrame": [
+        143.1,
+        -668.9,
+        1126.5,
+        -14.6
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "programmer",
+      "label": "程序员",
+      "text": "👨‍💻",
+      "glyphIndexes": [
+        1432
+      ],
+      "measuredFrame": [
+        68.4,
+        -839.8,
+        1201.2,
+        156.3
+      ],
+      "expectedFrame": [
+        68.4,
+        -839.8,
+        1201.2,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "pirate-flag",
+      "label": "海盗旗",
+      "text": "🏴‍☠️",
+      "glyphIndexes": [
+        1846
+      ],
+      "measuredFrame": [
+        70.3,
+        -766.6,
+        1199.2,
+        83
+      ],
+      "expectedFrame": [
+        70.3,
+        -766.6,
+        1199.2,
+        83
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "red-heart",
+      "label": "红心",
+      "text": "❤️",
+      "glyphIndexes": [
+        168
+      ],
+      "measuredFrame": [
+        92.8,
+        -839.8,
+        1176.8,
+        156.3
+      ],
+      "expectedFrame": [
+        92.8,
+        -839.8,
+        1176.8,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "smiley",
+      "label": "单独的笑脸",
+      "text": "😀",
+      "glyphIndexes": [
+        882
+      ],
+      "measuredFrame": [
+        136.7,
+        -839.8,
+        1132.8,
+        156.3
+      ],
+      "expectedFrame": [
+        136.7,
+        -839.8,
+        1132.8,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "white-flag",
+      "label": "单独的白旗",
+      "text": "🏳️",
+      "glyphIndexes": [
+        480
+      ],
+      "measuredFrame": [
+        180.7,
+        -839.8,
+        1088.9,
+        156.3
+      ],
+      "expectedFrame": [
+        180.7,
+        -839.8,
+        1088.9,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    },
+    {
+      "id": "rainbow",
+      "label": "单独的彩虹",
+      "text": "🌈",
+      "glyphIndexes": [
+        254
+      ],
+      "measuredFrame": [
+        105.5,
+        -839.8,
+        1164.1,
+        156.3
+      ],
+      "expectedFrame": [
+        105.5,
+        -839.8,
+        1164.1,
+        156.3
+      ],
+      "measuredWidth": 1269.5,
+      "expectedWidth": 1269.5,
+      "frameOk": true,
+      "widthOk": true,
+      "singleSticker": true,
+      "ok": true
+    }
+  ]
+}

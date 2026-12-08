@@ -473,3 +473,6 @@ export {
     load,
     loadSync
 };
+
+// Stamp-sheet consolidation helpers for the returned emoji sticker batch.
+export * from './stamp-sheet.mjs';

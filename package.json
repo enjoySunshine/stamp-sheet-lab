@@ -23,6 +23,8 @@
     "build": "npm run b:umd && npm run b:esm",
     "dist": " npm run d:umd && npm run d:esm",
     "test": "npm run build && npm run dist && mocha --recursive && npm run lint",
+    "stamp-sheet": "node bin/stamp-sheet.mjs",
+    "stamp-check": "node bin/stamp-sheet.mjs --check",
     "lint": "eslint src",
     "lint-fix": "eslint src --fix",
     "start": "esbuild --bundle src/opentype.mjs --outdir=dist --target=es2018 --format=esm  --out-extension:.js=.mjs     --define:DEBUG=false --global-name=opentype --watch --servedir=. --footer:js=\"(function (root, factory) { if (typeof define === 'function' && define.amd)define(factory); else if (typeof module === 'object' && module.exports)module.exports = factory(); else root.opentype = factory(); }(typeof self !== 'undefined' ? self : this, () => ({...opentype,'default':opentype})));\" --footer:js=\"new EventSource('/esbuild').addEventListener('change', () => location.reload())\"",
@@ -37,7 +39,8 @@
     "eslint": "^9.10.0"
   },
   "bin": {
-    "ot": "./bin/ot"
+    "ot": "./bin/ot",
+    "stamp-sheet": "./bin/stamp-sheet.mjs"
   },
   "files": [
     "dist"

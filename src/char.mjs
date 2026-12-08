@@ -50,3 +50,24 @@ export function isLatinChar(c) {
 export function isWhiteSpace(c) {
     return /\s/.test(c);
 }
+
+/**
+ * Check if a char is a Unicode variation selector (Mongolian, generic or
+ * ideographic). Variation selectors are invisible presentation markers: they
+ * are resolved by the Unicode Variation Sequence pass and are never part of a
+ * GSUB ligature sequence, so a ccmp ligature pass must be able to see through
+ * them when they are inserted inside a ZWJ/emoji sequence.
+ * @param {string} c a single char (may be an astral-plane selector)
+ */
+export function isVariationSelectorChar(c) {
+    if (c === null || c === undefined) return false;
+    const charCode = c.codePointAt(0);
+    return (
+        // Mongolian Variation Selectors
+        (charCode >= 0x180B && charCode <= 0x180D) ||
+        // Generic Variation Selectors (includes U+FE0F emoji presentation)
+        (charCode >= 0xFE00 && charCode <= 0xFE0F) ||
+        // Ideographic Variation Sequences
+        (charCode >= 0xE0100 && charCode <= 0xE01EF)
+    );
+}
